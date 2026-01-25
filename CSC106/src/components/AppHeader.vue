@@ -1,0 +1,1 @@
+<template><header class='h-16 bg-white shadow p-4'>Header</header></template>

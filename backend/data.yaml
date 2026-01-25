@@ -1,0 +1,6 @@
+train: sign_dataset/train/images
+val: sign_dataset/valid/images
+test: sign_dataset/test/images
+
+nc: 19
+names: ['A', 'Family', 'G', 'Hello', 'Help', 'House', 'I', 'I Love You', 'J', 'No', 'O', 'P', 'Please', 'Thank You', 'W', 'X', 'Y', 'Yes', 'Z']

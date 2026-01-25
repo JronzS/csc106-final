@@ -1,0 +1,1 @@
+<template><section class='p-6'><h2 class='text-xl font-bold mb-4'>{{ title }}</h2><slot/></section></template><script setup>defineProps({title:String})</script>

@@ -1,0 +1,1 @@
+<template><aside class='w-60 h-screen bg-white shadow'>Sidebar</aside></template>
